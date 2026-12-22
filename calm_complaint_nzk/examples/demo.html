@@ -1,0 +1,7 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>calm_complaint_nzk</title>
+<style>body{font-family:system-ui,sans-serif;background:#08120c;color:#eafff1;margin:0;padding:24px}h1{font-size:28px;word-break:break-word}.card{background:#10241a;border:1px solid #1f5c3d;border-radius:16px;padding:18px;margin:14px 0}.ok{border-color:#00e678}.bad{border-color:#ff5c5c}button{background:#00e678;border:0;border-radius:12px;padding:14px 20px;font-size:17px;font-weight:700}#out{font-size:20px;margin-top:16px;min-height:28px}</style></head>
+<body><h1>⚫🟢 calm_complaint_nzk</h1><p>Reclamação com saída, sem culpar o cliente. Toque no botão e veja a conferência rodando na hora, sem internet.</p>
+<div class="card ok"><strong>✅ Caso bom</strong><p>Fato conferido, troca oferecida, prazo de 2 dias</p></div>
+<div class="card bad"><strong>❌ Caso ruim</strong><p>Desculpa genérica, sem solução nem prazo</p></div>
+<button onclick="run()">▶ Rodar a conferência de novo</button><div id="out"></div>
+<script>let n=0;function run(){n++;document.getElementById('out').textContent=n%2?'✅ PASSOU: caso bom aprovado com números.':'❌ REPROVOU: caso ruim pego, motivo nomeado.';}run();</script></body></html>

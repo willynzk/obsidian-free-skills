@@ -1,0 +1,13 @@
+{
+  "now": "2026-12-22T10:28:00-03:00",
+  "complaints": [
+    {
+      "id": "r1",
+      "reply": "Pedimos desculpas pelo inconveniente. Sua opiniao e importante e vamos verificar com carinho.",
+      "fact_confirmed": "atraso de 2 dias confirmado no sistema",
+      "remedy": "credito de 30 reais na proxima compra",
+      "owner": "Ana",
+      "deadline": "2026-12-24T18:00:00-03:00"
+    }
+  ]
+}
