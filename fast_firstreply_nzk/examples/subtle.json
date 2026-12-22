@@ -1,0 +1,26 @@
+{
+  "now": "2026-12-22T10:28:00-03:00",
+  "tickets": [
+    {
+      "id": "c1",
+      "priority": "normal",
+      "received_at": "2026-12-22T09:00:00-03:00",
+      "first_reply_at": "2026-12-22T09:20:00-03:00",
+      "owner": "Ana"
+    },
+    {
+      "id": "c2",
+      "priority": "normal",
+      "received_at": "2026-12-22T09:05:00-03:00",
+      "first_reply_at": "2026-12-22T09:25:00-03:00",
+      "owner": "Ana"
+    },
+    {
+      "id": "c3",
+      "priority": "urgente",
+      "received_at": "2026-12-22T09:10:00-03:00",
+      "first_reply_at": "2026-12-22T09:42:00-03:00",
+      "owner": "Ana"
+    }
+  ]
+}
