@@ -1,0 +1,35 @@
+{
+  "week_start": "2026-01-05",
+  "today": "2026-01-09",
+  "updates": [
+    {
+      "project": "Site",
+      "status": "verde",
+      "done": [
+        "Pagina de contato publicada"
+      ],
+      "evidence": "link publico conferido",
+      "next_step": "Publicar pagina de servicos",
+      "owner": "Ana",
+      "due": "2026-01-14",
+      "metric": {
+        "previous": 100,
+        "current": 125,
+        "change_percent": 25
+      }
+    },
+    {
+      "project": "Atendimento",
+      "status": "amarelo",
+      "done": [
+        "Fila reduzida"
+      ],
+      "evidence": "relatorio da fila",
+      "next_step": "Contratar apoio temporario",
+      "owner": "Bruno",
+      "due": "2026-01-13",
+      "blocker": "Falta aprovacao",
+      "unblock_action": "Pedir aprovacao ao financeiro"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "week_start": "2026-01-05",
+  "today": "2026-01-09",
+  "updates": [
+    {
+      "project": "Vendas",
+      "status": "verde",
+      "done": [
+        "Campanha publicada"
+      ],
+      "evidence": "print da campanha",
+      "next_step": "Enviar relatorio ao gestor",
+      "owner": "Ana",
+      "due": "2026-01-12",
+      "metric": {
+        "previous": 200,
+        "current": 220,
+        "change_percent": 20
+      }
+    }
+  ]
+}
