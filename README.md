@@ -10,6 +10,10 @@
 
 | Skill | PT | EN |
 |---|---|---|
+| [`fast_firstreply_nzk`](fast_firstreply_nzk/) | Primeira resposta rápida, urgente não espera. | A fast first reply, urgent never waits. |
+| [`clear_orderstatus_nzk`](clear_orderstatus_nzk/) | Status do pedido claro, sem "em breve". | Clear order status, no vague "soon". |
+| [`honest_waittime_nzk`](honest_waittime_nzk/) | Tempo de espera honesto, conta da fila bate. | Honest wait time that matches the queue math. |
+| [`calm_complaint_nzk`](calm_complaint_nzk/) | Reclamação com saída, sem culpar o cliente. | A complaint answered with a real remedy. |
 | [`ultimate_decisionproof_nzk`](ultimate_decisionproof_nzk/) | Confere pagamento real, lucro e risco antes de gastar mais numa ideia. | Checks real payment, profit, and risk before you spend more on an idea. |
 | [`manyanswers_bestpick_nzk`](manyanswers_bestpick_nzk/) | Uma pergunta, vários modelos de IA, uma vencedora com prova. | One question, many AI models, one winner with proof. |
 | [`proof_summary_nzk`](proof_summary_nzk/) | Resumo com prova, sem número inventado. | A summary with proof, not invented numbers. |
