@@ -1,0 +1,35 @@
+{
+  "title": "Escolha do fornecedor",
+  "goal": "Decidir fornecedor e prazo de implantacao do sistema",
+  "starts_at": "2026-01-06T14:00:00-03:00",
+  "duration_minutes": 30,
+  "buffer_minutes": 5,
+  "attendees": [
+    {
+      "name": "Ana",
+      "role": "decide"
+    }
+  ],
+  "agenda": [
+    {
+      "topic": "Comparar propostas dos fornecedores",
+      "minutes": 15,
+      "owner": "Ana"
+    },
+    {
+      "topic": "Definir prazo e responsavel",
+      "minutes": 15,
+      "owner": "Ana"
+    }
+  ],
+  "decisions_needed": [
+    {
+      "question": "Qual fornecedor sera contratado?",
+      "owner": "Ana",
+      "options": [
+        "Fornecedor A",
+        "Fornecedor B"
+      ]
+    }
+  ]
+}

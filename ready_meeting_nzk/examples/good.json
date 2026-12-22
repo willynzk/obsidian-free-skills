@@ -1,0 +1,45 @@
+{
+  "title": "Fechamento da proposta",
+  "goal": "Decidir preco final e data de envio da proposta ao cliente",
+  "starts_at": "2026-01-06T10:00:00-03:00",
+  "duration_minutes": 45,
+  "buffer_minutes": 5,
+  "attendees": [
+    {
+      "name": "Ana",
+      "role": "decide preco"
+    },
+    {
+      "name": "Bruno",
+      "role": "apresenta custos"
+    }
+  ],
+  "agenda": [
+    {
+      "topic": "Custos e margem da proposta",
+      "minutes": 15,
+      "owner": "Bruno"
+    },
+    {
+      "topic": "Preco final e condicao de pagamento",
+      "minutes": 20,
+      "owner": "Ana"
+    }
+  ],
+  "decisions_needed": [
+    {
+      "question": "Qual preco final sera enviado?",
+      "owner": "Ana",
+      "options": [
+        "1200 a vista",
+        "1350 parcelado"
+      ]
+    }
+  ],
+  "pre_reads": [
+    {
+      "title": "Planilha de custos",
+      "source": "arquivo interno de custos"
+    }
+  ]
+}

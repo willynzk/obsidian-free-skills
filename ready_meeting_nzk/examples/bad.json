@@ -1,0 +1,21 @@
+{
+  "title": "Alinhamento",
+  "goal": "Conversar",
+  "starts_at": "amanha",
+  "duration_minutes": 30,
+  "buffer_minutes": 5,
+  "attendees": [
+    {
+      "name": "Ana",
+      "role": ""
+    }
+  ],
+  "agenda": [
+    {
+      "topic": "geral",
+      "minutes": 40,
+      "owner": ""
+    }
+  ],
+  "decisions_needed": []
+}
