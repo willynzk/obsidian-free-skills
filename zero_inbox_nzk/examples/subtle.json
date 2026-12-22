@@ -1,0 +1,15 @@
+{
+  "now": "2026-01-05T09:00:00-03:00",
+  "messages": [
+    {
+      "id": "m9",
+      "sender": "Cliente B",
+      "subject": "Pode confirmar hoje?",
+      "category": "arquivar",
+      "priority": "baixa",
+      "deadline": "2026-01-05T18:00:00-03:00",
+      "question": true,
+      "next_step": "Arquivar depois"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "now": "2026-01-05T09:00:00-03:00",
+  "messages": [
+    {
+      "id": "m1",
+      "sender": "Cliente A",
+      "subject": "Aprova a proposta?",
+      "category": "decidir",
+      "priority": "alta",
+      "deadline": "2026-01-05T15:00:00-03:00",
+      "question": true,
+      "next_step": "Responder aprovando ou pedindo ajuste"
+    },
+    {
+      "id": "m2",
+      "sender": "Banco",
+      "subject": "Documento solicitado",
+      "category": "responder",
+      "priority": "alta",
+      "deadline": "2026-01-06T08:00:00-03:00",
+      "sensitive": true,
+      "auto_reply": false,
+      "next_step": "Enviar documento pelo canal oficial"
+    },
+    {
+      "id": "m3",
+      "sender": "Fornecedor",
+      "subject": "Entrega confirmada",
+      "category": "aguardar",
+      "priority": "media",
+      "next_step": "Conferir recebimento na sexta"
+    },
+    {
+      "id": "m4",
+      "sender": "Newsletter",
+      "subject": "Novidades da semana",
+      "category": "arquivar",
+      "priority": "baixa",
+      "newsletter": true,
+      "next_step": "Arquivar apos leitura"
+    }
+  ]
+}

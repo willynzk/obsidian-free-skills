@@ -1,0 +1,26 @@
+{
+  "now": "2026-01-05T09:00:00-03:00",
+  "messages": [
+    {
+      "id": "m1",
+      "sender": "Cliente A",
+      "subject": "Urgente",
+      "category": "responder",
+      "priority": "alta",
+      "deadline": "2026-01-04T09:00:00-03:00",
+      "question": true,
+      "next_step": ""
+    },
+    {
+      "id": "m1",
+      "sender": "Banco",
+      "subject": "Senha",
+      "category": "arquivar",
+      "priority": "baixa",
+      "sensitive": true,
+      "auto_reply": true,
+      "question": true,
+      "next_step": "Arquivar"
+    }
+  ]
+}
