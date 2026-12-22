@@ -12,6 +12,10 @@
 |---|---|---|
 | [`ultimate_decisionproof_nzk`](ultimate_decisionproof_nzk/) | Confere pagamento real, lucro e risco antes de gastar mais numa ideia. | Checks real payment, profit, and risk before you spend more on an idea. |
 | [`manyanswers_bestpick_nzk`](manyanswers_bestpick_nzk/) | Uma pergunta, vários modelos de IA, uma vencedora com prova. | One question, many AI models, one winner with proof. |
+| [`proof_summary_nzk`](proof_summary_nzk/) | Resumo com prova, sem número inventado. | A summary with proof, not invented numbers. |
+| [`clear_week_nzk`](clear_week_nzk/) | Semana clara, sem status verde mentiroso. | A clear week, with no fake green status. |
+| [`ready_meeting_nzk`](ready_meeting_nzk/) | Reunião pronta antes de começar. | A meeting that is ready before it starts. |
+| [`zero_inbox_nzk`](zero_inbox_nzk/) | Caixa de entrada zerada sem perder o urgente. | Inbox zero without losing what is urgent. |
 
 ## Como usar / How to use
 
