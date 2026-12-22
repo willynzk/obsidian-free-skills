@@ -1,0 +1,18 @@
+{
+  "source_title": "Relatorio",
+  "sections": [
+    {
+      "id": "prazo",
+      "key": true,
+      "text": "A implantacao comeca em 12 de janeiro e termina em 30 de janeiro, com treinamento da equipe."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A implantacao custa 9000 reais e comeca amanha.",
+      "source_section": "custo",
+      "quote": "custo total aprovado",
+      "confidence": "alta"
+    }
+  ]
+}

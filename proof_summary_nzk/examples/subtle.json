@@ -1,0 +1,18 @@
+{
+  "source_title": "Relatorio de implantacao",
+  "sections": [
+    {
+      "id": "prazo",
+      "key": true,
+      "text": "A implantacao comeca em 12 de janeiro e termina em 30 de janeiro, com treinamento da equipe na ultima semana."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A implantacao comeca em 21 de janeiro.",
+      "source_section": "prazo",
+      "quote": "comeca em 12 de janeiro e termina em 30 de janeiro",
+      "confidence": "alta"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "source_title": "Relatorio de implantacao",
+  "sections": [
+    {
+      "id": "prazo",
+      "key": true,
+      "text": "A implantacao comeca em 12 de janeiro e termina em 30 de janeiro, com treinamento da equipe na ultima semana."
+    },
+    {
+      "id": "custo",
+      "key": true,
+      "text": "O custo total aprovado e 4800 reais, dividido em duas parcelas iguais sem juros."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A implantacao vai de 12 a 30 de janeiro.",
+      "source_section": "prazo",
+      "quote": "comeca em 12 de janeiro e termina em 30 de janeiro",
+      "confidence": "alta"
+    },
+    {
+      "text": "O custo total aprovado e 4800 reais em duas parcelas.",
+      "source_section": "custo",
+      "quote": "custo total aprovado e 4800 reais, dividido em duas parcelas",
+      "confidence": "alta"
+    }
+  ],
+  "unknowns": [
+    "O relatorio nao diz quem conduz o treinamento."
+  ]
+}
