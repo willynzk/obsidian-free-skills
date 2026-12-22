@@ -1,0 +1,14 @@
+{
+  "now": "2026-12-22T10:28:00-03:00",
+  "queues": [
+    {
+      "name": "balcao",
+      "people_ahead": 4,
+      "avg_minutes_each": 10,
+      "quoted_min": 5,
+      "quoted_max": 10,
+      "updated_at": "2026-12-22T09:00:00-03:00",
+      "update_promise": ""
+    }
+  ]
+}
