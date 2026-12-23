@@ -1,0 +1,22 @@
+{
+  "giveaways": [
+    {
+      "id": "s1",
+      "prize": "premio surpresa",
+      "starts_at": "2026-12-23T09:00:00-03:00",
+      "ends_at": null,
+      "winner_announce_at": null,
+      "winner_method": "a equipe escolhe o melhor comentario",
+      "entry_actions": [
+        "seguir",
+        "curtir",
+        "comentar",
+        "compartilhar",
+        "marcar 5 amigos",
+        "postar nos stories"
+      ],
+      "eligibility": "",
+      "sponsor": ""
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "giveaways": [
+    {
+      "id": "s1",
+      "prize": "Um jantar completo para duas pessoas no restaurante",
+      "starts_at": "2026-12-23T09:00:00-03:00",
+      "ends_at": "2026-12-30T23:59:00-03:00",
+      "winner_announce_at": "2027-01-19T12:00:00-03:00",
+      "winner_method": "sorteio aleatorio entre os comentarios validos",
+      "entry_actions": [
+        "seguir o perfil",
+        "marcar um amigo"
+      ],
+      "eligibility": "maiores de 18 anos",
+      "sponsor": "Restaurante Central"
+    }
+  ]
+}

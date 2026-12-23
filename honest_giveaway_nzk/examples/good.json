@@ -1,0 +1,20 @@
+{
+  "giveaways": [
+    {
+      "id": "s1",
+      "prize": "Uma cesta de cafe da manha completa para duas pessoas",
+      "starts_at": "2026-12-23T09:00:00-03:00",
+      "ends_at": "2026-12-30T23:59:00-03:00",
+      "winner_announce_at": "2027-01-01T12:00:00-03:00",
+      "winner_method": "sorteio aleatorio entre os comentarios validos, gravado em video",
+      "entry_actions": [
+        "seguir o perfil",
+        "curtir o post",
+        "marcar um amigo"
+      ],
+      "eligibility": "maiores de 18 anos da cidade",
+      "sponsor": "Padaria Central",
+      "cost_to_enter": 0
+    }
+  ]
+}
