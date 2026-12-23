@@ -1,0 +1,21 @@
+{
+  "images": [
+    {
+      "id": "i1",
+      "role": "informativa",
+      "alt": "Bolo de cenoura fatiado em prato branco, cobertura de chocolate escorrendo",
+      "caption": "Nosso bolo de cenoura da semana"
+    },
+    {
+      "id": "i2",
+      "role": "decorativa",
+      "alt": ""
+    },
+    {
+      "id": "i3",
+      "role": "grafico",
+      "alt": "Grafico de vendas subindo de janeiro a junho",
+      "long_description": "Vendas de 120 unidades em janeiro para 340 em junho, alta de 183 por cento"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "id": "i1",
+      "role": "informativa",
+      "alt": "IMG_4821.jpg"
+    },
+    {
+      "id": "i2",
+      "role": "decorativa",
+      "alt": "fundo bonito com bolinhas coloridas de enfeite"
+    }
+  ]
+}
