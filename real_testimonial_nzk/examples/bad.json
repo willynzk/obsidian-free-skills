@@ -1,0 +1,14 @@
+{
+  "now": "2026-12-22T22:28:00-03:00",
+  "testimonials": [
+    {
+      "id": "d1",
+      "quote": "Melhor servico que ja vi, recomendo demais para todo mundo",
+      "author": "cliente satisfeito",
+      "permission": false,
+      "date": "2027-02-01T10:00:00-03:00",
+      "product": "",
+      "rating": 9
+    }
+  ]
+}
