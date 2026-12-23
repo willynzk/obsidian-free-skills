@@ -1,0 +1,18 @@
+{
+  "boletos": [
+    {
+      "id": "mensalidade",
+      "expected_beneficiary": "Escola Exemplo LTDA",
+      "screen_beneficiary": "ESCOLA EXEMPLO LTDA",
+      "expected_document": "12.345.678/0001-90",
+      "screen_document": "12345678000190",
+      "expected_amount": 123.45,
+      "screen_amount": 123.45,
+      "due_date": "2027-01-10",
+      "screen_due_date": "2027-01-10",
+      "digitable_line": "00191111111111111111111111111111111110000012345",
+      "printed_bank_code": "001",
+      "found_in_dda": true
+    }
+  ]
+}
