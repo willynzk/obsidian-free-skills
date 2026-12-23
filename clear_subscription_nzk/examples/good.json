@@ -1,0 +1,22 @@
+{
+  "today": "2026-12-23",
+  "declared_monthly_total": 89.9,
+  "subscriptions": [
+    {
+      "name": "Musica",
+      "amount": 21.9,
+      "cycle_months": 1,
+      "last_used_days": 1,
+      "decision": "keep",
+      "cancel_path": "app > conta > cancelar"
+    },
+    {
+      "name": "Nuvem anual",
+      "amount": 816.0,
+      "cycle_months": 12,
+      "last_used_days": 3,
+      "decision": "keep",
+      "cancel_path": "site > plano > cancelar"
+    }
+  ]
+}
