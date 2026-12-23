@@ -1,0 +1,18 @@
+{
+  "photos": [
+    {
+      "id": "fachada",
+      "destination": "public",
+      "gps_present": true,
+      "gps_removed": false,
+      "device_serial_present": true,
+      "original_file_sent": true,
+      "visible_document": true,
+      "visible_plate": true,
+      "visible_address": true,
+      "visible_screen": false,
+      "people_present": true,
+      "people_permission": false
+    }
+  ]
+}

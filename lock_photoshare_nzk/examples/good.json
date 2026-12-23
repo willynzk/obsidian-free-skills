@@ -1,0 +1,18 @@
+{
+  "photos": [
+    {
+      "id": "produto",
+      "destination": "public",
+      "gps_present": true,
+      "gps_removed": true,
+      "device_serial_present": false,
+      "original_file_sent": false,
+      "visible_document": false,
+      "visible_plate": false,
+      "visible_address": false,
+      "visible_screen": false,
+      "people_present": false,
+      "people_permission": true
+    }
+  ]
+}
