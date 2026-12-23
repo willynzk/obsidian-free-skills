@@ -1,0 +1,11 @@
+{
+  "posts": [
+    {
+      "id": "p1",
+      "caption": "Gente, essa cafeteira mudou minha manha, link na bio para comprar a sua",
+      "paid": true,
+      "affiliate": true,
+      "platform_label": false
+    }
+  ]
+}

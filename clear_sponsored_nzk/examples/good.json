@@ -1,0 +1,11 @@
+{
+  "posts": [
+    {
+      "id": "p1",
+      "caption": "Publicidade: testei a cafeteira nova da marca e mostro o cafe saindo no video",
+      "paid": true,
+      "platform_label": true,
+      "ai_generated": false
+    }
+  ]
+}
