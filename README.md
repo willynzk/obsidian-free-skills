@@ -10,6 +10,10 @@
 
 | Skill | PT | EN |
 |---|---|---|
+| [`safe_boleto_nzk`](safe_boleto_nzk/) | Boleto conferido antes de pagar, beneficiário na tela manda. | Check the boleto before paying; the payee on screen decides. |
+| [`clear_subscription_nzk`](clear_subscription_nzk/) | Assinatura esquecida aparece antes de renovar. | Forgotten subscriptions surface before they renew. |
+| [`ready_emergency_nzk`](ready_emergency_nzk/) | Reserva de emergência com conta que fecha. | An emergency fund whose math actually closes. |
+| [`lock_photoshare_nzk`](lock_photoshare_nzk/) | Foto compartilhada sem entregar seu endereço. | Share the photo without handing over your address. |
 | [`clear_alttext_nzk`](clear_alttext_nzk/) | Texto alternativo que descreve de verdade. | Alt text that actually describes the image. |
 | [`honest_giveaway_nzk`](honest_giveaway_nzk/) | Sorteio com regra clara, sem sumir com o ganhador. | A giveaway with clear rules and a named winner date. |
 | [`real_testimonial_nzk`](real_testimonial_nzk/) | Depoimento de gente de verdade, com permissão. | A testimonial from a real person, with permission. |
