@@ -1,0 +1,15 @@
+{
+  "now": "2026-12-22T22:28:00-03:00",
+  "testimonials": [
+    {
+      "id": "d1",
+      "quote": "O bolo chegou no horario e estava fresquinho, pedi de novo na semana seguinte",
+      "author": "Marina S.",
+      "permission": true,
+      "date": "2026-12-18T10:00:00-03:00",
+      "product": "bolo de cenoura",
+      "rating": 5,
+      "edited": false
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "now": "2026-12-22T22:28:00-03:00",
+  "testimonials": [
+    {
+      "id": "d1",
+      "quote": "Atendimento perfeito e entrega rapidissima, nota dez em tudo",
+      "author": "Carlos M.",
+      "permission": true,
+      "date": "2026-12-15T10:00:00-03:00",
+      "product": "entrega de encomenda",
+      "edited": true,
+      "original_quote": "O produto e bom, mas a entrega demorou tres dias e ninguem avisou"
+    }
+  ]
+}
