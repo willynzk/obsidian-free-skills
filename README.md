@@ -10,6 +10,10 @@
 
 | Skill | PT | EN |
 |---|---|---|
+| [`clear_alttext_nzk`](clear_alttext_nzk/) | Texto alternativo que descreve de verdade. | Alt text that actually describes the image. |
+| [`honest_giveaway_nzk`](honest_giveaway_nzk/) | Sorteio com regra clara, sem sumir com o ganhador. | A giveaway with clear rules and a named winner date. |
+| [`real_testimonial_nzk`](real_testimonial_nzk/) | Depoimento de gente de verdade, com permissão. | A testimonial from a real person, with permission. |
+| [`clear_sponsored_nzk`](clear_sponsored_nzk/) | Publicidade avisada no começo, não escondida. | Sponsored content labeled up front, not buried. |
 | [`fast_firstreply_nzk`](fast_firstreply_nzk/) | Primeira resposta rápida, urgente não espera. | A fast first reply, urgent never waits. |
 | [`clear_orderstatus_nzk`](clear_orderstatus_nzk/) | Status do pedido claro, sem "em breve". | Clear order status, no vague "soon". |
 | [`honest_waittime_nzk`](honest_waittime_nzk/) | Tempo de espera honesto, conta da fila bate. | Honest wait time that matches the queue math. |
