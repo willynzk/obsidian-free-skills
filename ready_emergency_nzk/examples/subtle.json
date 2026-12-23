@@ -1,0 +1,10 @@
+{
+  "monthly_essential": 3000,
+  "months_target": 4,
+  "income_type": "stable",
+  "current_saved": 2000,
+  "monthly_contribution": 500,
+  "claimed_months_to_goal": 10,
+  "separate_account": true,
+  "where_kept": "daily_liquidity"
+}

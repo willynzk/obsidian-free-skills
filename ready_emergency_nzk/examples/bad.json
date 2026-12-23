@@ -1,0 +1,10 @@
+{
+  "monthly_essential": 3000,
+  "months_target": 1,
+  "income_type": "variable",
+  "current_saved": 0,
+  "monthly_contribution": 0,
+  "claimed_months_to_goal": 6,
+  "separate_account": false,
+  "where_kept": "locked_2_years"
+}
